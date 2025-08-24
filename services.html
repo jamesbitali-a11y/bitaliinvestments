@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Businesses - Bitali Investments</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: #f8f9fa;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* Header */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      background: #002147;
+      color: white;
+      position: sticky;
+      top: 0;
+    }
+
+    header .logo {
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    header nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: white;
+      font-weight: 500;
+    }
+
+    header nav a:hover,
+    header nav .active {
+      color: #FFD700;
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                  url("services-hero.jpg") center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .hero h1 {
+      font-size: 42px;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    /* Business Sections */
+    .business {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 60px 40px;
+      background: white;
+      margin: 30px auto;
+      max-width: 1100px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    .business:nth-child(even) {
+      flex-direction: row-reverse;
+      background: #f1f1f1;
+    }
+
+    .business img {
+      width: 45%;
+      border-radius: 10px;
+    }
+
+    .business-content {
+      width: 50%;
+      padding: 20px;
+    }
+
+    .business-content h2 {
+      color: #002147;
+      margin-bottom: 15px;
+    }
+
+    .business-content p {
+      margin-bottom: 20px;
+      text-align: justify;
+    }
+
+    /* Footer */
+    footer {
+      background: #00152e;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    /* Responsive */
+    @media(max-width: 900px) {
+      .business {
+        flex-direction: column !important;
+        text-align: center;
+      }
+      .business img, .business-content {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">Bitali Investments</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="services.html" class="active">Our Businesses</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>Our Businesses</h1>
+    <p>Bitali Investments is focused on Farming, Real Estate, and Hospitality, building sustainable solutions and opportunities for communities across Uganda.</p>
+  </section>
+
+  <!-- Farming -->
+  <section class="business">
+    <img src="farm.jpg" alt="Farming at Bitali Investments">
+    <div class="business-content">
+      <h2>Farming</h2>
+      <p>We grow cash crops such as beans and posho, targeting schools and the general public as our market. Our livestock operations include cattle for meat and dairy production, as well as layers for eggs. These initiatives are designed to supply quality products consistently and sustainably while supporting community nutrition and local demand.</p>
+    </div>
+  </section>
+
+  <!-- Real Estate -->
+  <section class="business">
+    <img src="realestate.jpg" alt="Real Estate by Bitali Investments">
+    <div class="business-content">
+      <h2>Real Estate</h2>
+      <p>Bitali Investments is constructing affordable rental houses and apartments in multiple locations across the country. Our focus is to provide modern, quality housing solutions accessible to a wide range of tenants, ensuring comfort and convenience while meeting the growing housing demand.</p>
+    </div>
+  </section>
+
+  <!-- Hospitality -->
+  <section class="business">
+    <img src="hospitality.jpg" alt="Hospitality at Bitali Investments">
+    <div class="business-content">
+      <h2>Hospitality</h2>
+      <p>Our hospitality projects, including hotels and lodges, are currently under construction and will soon launch. They are designed to offer relaxation, comfort, and high-quality experiences for guests. Once operational, they will provide modern accommodation and leisure services for both locals and visitors.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Bitali Investments. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - Bitali Investments</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: #f8f9fa;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* Header */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      background: #002147;
+      color: white;
+      position: sticky;
+      top: 0;
+    }
+
+    header .logo {
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    header nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: white;
+      font-weight: 500;
+    }
+
+    header nav a:hover,
+    header nav .active {
+      color: #FFD700;
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                  url("about-hero.jpg") center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .hero h1 {
+      font-size: 42px;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    /* About Section */
+    .about {
+      padding: 60px 40px;
+      background: white;
+      max-width: 1000px;
+      margin: 40px auto;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    .about h2 {
+      text-align: center;
+      color: #002147;
+      margin-bottom: 20px;
+    }
+
+    .about p {
+      margin-bottom: 20px;
+      text-align: justify;
+    }
+
+    /* Values */
+    .values {
+      background: #f1f1f1;
+      padding: 50px 40px;
+      text-align: center;
+    }
+
+    .values h2 {
+      color: #002147;
+      margin-bottom: 25px;
+    }
+
+    .value-list {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+    }
+
+    .value {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      width: 30%;
+      margin: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    .value h3 {
+      color: #002147;
+      margin-bottom: 10px;
+    }
+
+    /* Footer */
+    footer {
+      background: #00152e;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    /* Responsive */
+    @media(max-width: 900px) {
+      .value-list {
+        flex-direction: column;
+        align-items: center;
+      }
+      .value {
+        width: 80%;
+      }
+      .hero h1 {
+        font-size: 32px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">Bitali Investments</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html" class="active">About Us</a>
+      <a href="services.html">Our Businesses</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>About Bitali Investments</h1>
+    <p>Founded by James Bitali Opiyo, Bitali Investments is a growing business group committed to sustainable solutions in farming, real estate, and hospitality.</p>
+  </section>
+
+  <!-- About Content -->
+  <section class="about">
+    <h2>Our Story</h2>
+    <p>Bitali Investments is a newly established business group focused on creating value across multiple industries. The initiative, led by Co-founder and CEO <strong>James Bitali Opiyo</strong>, began with a vision to provide sustainable solutions for communities while offering profitable investment opportunities. Though still in its early stages, Bitali Investments is committed to growth, quality service, and building trust with clients and partners.</p>
+
+    <h2>Our Mission</h2>
+    <p>To provide sustainable and innovative solutions in agriculture, real estate, and hospitality that empower communities, create opportunities, and drive economic growth.</p>
+
+    <h2>Our Vision</h2>
+    <p>To become a trusted and respected investment group recognized for fostering growth, improving livelihoods, and delivering excellence in all our ventures.</p>
+  </section>
+
+  <!-- Values -->
+  <section class="values">
+    <h2>Our Core Values</h2>
+    <div class="value-list">
+      <div class="value">
+        <h3>Integrity</h3>
+        <p>We operate with honesty, transparency, and fairness in all our dealings.</p>
+      </div>
+      <div class="value">
+        <h3>Innovation</h3>
+        <p>We embrace creativity and continuous improvement to provide modern solutions.</p>
+      </div>
+      <div class="value">
+        <h3>Excellence</h3>
+        <p>We are committed to high-quality services and exceptional customer experiences.</p>
+      </div>
+      <div class="value">
+        <h3>Sustainability</h3>
+        <p>We prioritize environmentally and socially responsible practices in every business sector.</p>
+      </div>
+      <div class="value">
+        <h3>Growth</h3>
+        <p>We focus on creating opportunities for our clients, communities, and the business itself.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Bitali Investments. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
